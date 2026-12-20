@@ -114,7 +114,7 @@ claude
 
 ## 📄 许可证
 
-MIT License - 详见 [LICENSE](./LICENSE)
+MITNC-1.0 - 详见 [LICENSE](./LICENSE)
 
 ## 👤 团队
 
