@@ -164,7 +164,7 @@ export EASYSCHOLAR_SECRET_KEY=your_key        # 期刊质量评估（可选）
 
 - **版本**: 0.1.0
 - **Claude Code要求**: ≥2.0.0
-- **许可证**: MIT License
+- **许可证**: MITNC-1.0（详见仓库根目录 LICENSE）
 
 ---
 
